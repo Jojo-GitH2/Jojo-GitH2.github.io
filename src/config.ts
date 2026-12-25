@@ -68,7 +68,7 @@ export const siteConfig = {
   ],
   experience: [
     {
-      company: "Igoglobal International Inc. — Hybrid",
+      company: "Igoglobal International Inc.",
       title: "DevOps Engineer (Cloud & Platform)",
       dateRange: "December 2024 - Present",
       bullets: [
@@ -81,7 +81,7 @@ export const siteConfig = {
       ],
     },
     {
-      company: "Zone — Remote",
+      company: "Zone",
       title: "Graduate Software Engineer Intern",
       dateRange: "December 2024 - June 2025",
       bullets: [
@@ -89,7 +89,7 @@ export const siteConfig = {
       ],
     },
     {
-      company: "BlueCedar Foundation For Skills And Youth Empowerment — Remote",
+      company: "BlueCedar Foundation For Skills And Youth Empowerment",
       title: "Lead Mentor (Cloud & DevOps)",
       dateRange: "January 2024 - October 2024",
       bullets: [
@@ -97,7 +97,7 @@ export const siteConfig = {
       ],
     },
     {
-      company: "Knixat (A Perizer Company) — Remote",
+      company: "Knixat (A Perizer Company)",
       title: "Azure DevOps Intern",
       dateRange: "September 2023 - December 2023",
       bullets: [
